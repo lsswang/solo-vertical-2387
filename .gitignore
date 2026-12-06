@@ -1,0 +1,4 @@
+_worktrees/
+*.sqlite
+__pycache__/
+*.pyc
